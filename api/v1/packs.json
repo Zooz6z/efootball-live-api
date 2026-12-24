@@ -1,37 +1,254 @@
 [
   {
-    "id": "edb8fd82e66a",
-    "title": "Packs",
-    "player_count": null,
-    "release_date": "2026-12-24",
-    "source_url": "https://pesdb.net/efootball/packs/"
-  },
-  {
     "id": "a323e2b91f79",
-    "title": "Show Time Defensive Stalwart 11 Players 2026-12-24",
+    "category": "Show Time",
+    "title": "Defensive Stalwart",
     "player_count": 11,
     "release_date": "2026-12-24",
+    "image_url": "https://pesdb.net/assets/img/card/f106804294079370.png",
     "source_url": "https://pesdb.net/efootball/packs/defensive-stalwart-2026-12-24"
   },
   {
     "id": "aa38d2a41d0e",
-    "title": "Big Time & Show Time Brasileirão 12 Players 2026-12-24",
+    "category": "Big Time & Show Time",
+    "title": "Brasileirão",
     "player_count": 12,
     "release_date": "2026-12-24",
+    "image_url": "https://pesdb.net/assets/img/card/f89138019808048.png",
     "source_url": "https://pesdb.net/efootball/packs/brasileirao-2026-12-24"
   },
   {
     "id": "aec8057bdf7a",
-    "title": "POTW Worldwide 24 Dec '26 11 Players 2026-12-24",
+    "category": "POTW",
+    "title": "Worldwide 24 Dec '26",
     "player_count": 11,
     "release_date": "2026-12-24",
+    "image_url": "https://pesdb.net/assets/img/card/f52906749462951.png",
     "source_url": "https://pesdb.net/efootball/packs/worldwide-24-dec-26-2026-12-24"
   },
   {
     "id": "59eed1462378",
-    "title": "POTS Brasileirão 19 Players 2026-12-24",
+    "category": "POTS",
+    "title": "Brasileirão",
     "player_count": 19,
     "release_date": "2026-12-24",
+    "image_url": "https://pesdb.net/assets/img/card/f55073828898601.png",
     "source_url": "https://pesdb.net/efootball/packs/brasileirao-2026-12-24-50fc8123"
+  },
+  {
+    "id": "2d9032a964da",
+    "category": "Epic",
+    "title": "European Clubs Attackers",
+    "player_count": 11,
+    "release_date": "2026-12-21",
+    "image_url": "https://pesdb.net/assets/img/card/f88046292699674.png",
+    "source_url": "https://pesdb.net/efootball/packs/european-clubs-attackers-2026-12-21"
+  },
+  {
+    "id": "b1c4a5421c34",
+    "category": "Epic",
+    "title": "Japan",
+    "player_count": 11,
+    "release_date": "2026-12-21",
+    "image_url": "https://pesdb.net/assets/img/card/f88047634874531.png",
+    "source_url": "https://pesdb.net/efootball/packs/japan-2026-12-21"
+  },
+  {
+    "id": "3eccc910a412",
+    "category": "Epic",
+    "title": "Festive Season",
+    "player_count": 27,
+    "release_date": "2026-12-17",
+    "image_url": "https://pesdb.net/assets/img/card/f88041460860895.png",
+    "source_url": "https://pesdb.net/efootball/packs/festive-season-2026-12-17"
+  },
+  {
+    "id": "4ea8ad11b5c0",
+    "category": "Epic",
+    "title": "Festive Season Special",
+    "player_count": 7,
+    "release_date": "2026-12-17",
+    "image_url": "https://pesdb.net/assets/img/card/f88041460860895.png",
+    "source_url": "https://pesdb.net/efootball/packs/festive-season-special-2026-12-17"
+  },
+  {
+    "id": "9e9cd644f46c",
+    "category": "POTM",
+    "title": "Trendyol Süper Lig",
+    "player_count": 6,
+    "release_date": "2026-12-17",
+    "image_url": "https://pesdb.net/assets/img/card/f53988812772244.png",
+    "source_url": "https://pesdb.net/efootball/packs/trendyol-super-lig-2026-12-17"
+  },
+  {
+    "id": "cf968d8f8fe5",
+    "category": "POTM",
+    "title": "Brasileirão",
+    "player_count": 6,
+    "release_date": "2026-12-17",
+    "image_url": "https://pesdb.net/assets/img/card/f53991765562679.png",
+    "source_url": "https://pesdb.net/efootball/packs/brasileirao-2026-12-17"
+  },
+  {
+    "id": "ed4433f8a6a5",
+    "category": "POTM",
+    "title": "J.LEAGUE",
+    "player_count": 6,
+    "release_date": "2026-12-17",
+    "image_url": "https://pesdb.net/assets/img/card/f53986396886323.png",
+    "source_url": "https://pesdb.net/efootball/packs/j-league-2026-12-17"
+  },
+  {
+    "id": "f4f954aab6e4",
+    "category": "Highlight",
+    "title": "European Clubs Selection",
+    "player_count": 11,
+    "release_date": "2026-12-03",
+    "image_url": "https://pesdb.net/assets/img/card/f105874970506960.png",
+    "source_url": "https://pesdb.net/efootball/packs/european-clubs-selection-2026-12-03"
+  },
+  {
+    "id": "deb1769a98b4",
+    "category": "Epic",
+    "title": "Friend Invitation",
+    "player_count": 5,
+    "release_date": "2026-12-03",
+    "image_url": "https://pesdb.net/assets/img/card/f88047634879286.png",
+    "source_url": "https://pesdb.net/efootball/packs/friend-invitation-2026-12-03"
+  },
+  {
+    "id": "434d436f953f",
+    "category": "Highlight",
+    "title": "The Academy Stars",
+    "player_count": 8,
+    "release_date": "2026-12-03",
+    "image_url": "https://pesdb.net/assets/img/card/f105881681429533.png",
+    "source_url": "https://pesdb.net/efootball/packs/the-academy-stars-2026-12-03"
+  },
+  {
+    "id": "d557a96b236d",
+    "category": "League Selection",
+    "title": "Spanish Nov '26",
+    "player_count": 11,
+    "release_date": "2026-11-05",
+    "image_url": "https://pesdb.net/assets/img/card/f105874702075941.png",
+    "source_url": "https://pesdb.net/efootball/packs/spanish-nov-26-2026-11-05"
+  },
+  {
+    "id": "22802c956d6c",
+    "category": "Show Time",
+    "title": "Road to CAF AFCON 2027",
+    "player_count": 4,
+    "release_date": "2026-09-17",
+    "image_url": "https://pesdb.net/assets/img/card/f106797935502918.png",
+    "source_url": "https://pesdb.net/efootball/packs/road-to-caf-afcon-2027-2026-09-17"
+  },
+  {
+    "id": "cc76ced0c456",
+    "category": "Show Time",
+    "title": "Welcome to eFootball™",
+    "player_count": 1,
+    "release_date": "2026-08-13",
+    "image_url": "https://pesdb.net/assets/img/card/f106784966581591.png",
+    "source_url": "https://pesdb.net/efootball/packs/welcome-to-efootball-2026-08-13"
+  },
+  {
+    "id": "dc13afb04a50",
+    "category": "Pep Guardiola",
+    "title": "2 Players",
+    "player_count": 2,
+    "release_date": "2026-12-17",
+    "image_url": "https://pesdb.net/assets/img/card/f105880339131739.png",
+    "source_url": "https://pesdb.net/efootball/packs/pep-guardiola-2026-12-17"
+  },
+  {
+    "id": "451c19ba9174",
+    "category": "FC Barcelona 26-27",
+    "title": "11 Players",
+    "player_count": 11,
+    "release_date": "2026-12-03",
+    "image_url": "https://pesdb.net/assets/img/card/f106802683434011.png",
+    "source_url": "https://pesdb.net/efootball/packs/fc-barcelona-26-27-2026-12-03"
+  },
+  {
+    "id": "abd710fe5a5f",
+    "category": "National Legends",
+    "title": "17 Players",
+    "player_count": 17,
+    "release_date": "2026-11-12",
+    "image_url": "https://pesdb.net/assets/img/card/f88046561316290.png",
+    "source_url": "https://pesdb.net/efootball/packs/national-legends-2026-11-12"
+  },
+  {
+    "id": "6187715a77ff",
+    "category": "Arsenal FC 26-27",
+    "title": "11 Players",
+    "player_count": 11,
+    "release_date": "2026-11-12",
+    "image_url": "https://pesdb.net/assets/img/card/f106802415006264.png",
+    "source_url": "https://pesdb.net/efootball/packs/arsenal-fc-26-27-2026-11-12"
+  },
+  {
+    "id": "c14974a42d62",
+    "category": "Arsène Wenger",
+    "title": "2 Players",
+    "player_count": 2,
+    "release_date": "2026-11-12",
+    "image_url": "https://pesdb.net/assets/img/card/f105880070782106.png",
+    "source_url": "https://pesdb.net/efootball/packs/arsene-wenger-2026-11-12"
+  },
+  {
+    "id": "840bf7e09ae3",
+    "category": "Borussia Dortmund 26-27",
+    "title": "11 Players",
+    "player_count": 11,
+    "release_date": "2026-10-22",
+    "image_url": "https://pesdb.net/assets/img/card/f106802146570881.png",
+    "source_url": "https://pesdb.net/efootball/packs/borussia-dortmund-26-27-2026-10-22"
+  },
+  {
+    "id": "a3881156a8cd",
+    "category": "Jürgen Klopp",
+    "title": "2 Players",
+    "player_count": 2,
+    "release_date": "2026-10-15",
+    "image_url": "https://pesdb.net/assets/img/card/f105864501511999.png",
+    "source_url": "https://pesdb.net/efootball/packs/jurgen-klopp-2026-10-15"
+  },
+  {
+    "id": "5da9cb2b1817",
+    "category": "Internazionale Milano 26-27",
+    "title": "11 Players",
+    "player_count": 11,
+    "release_date": "2026-10-08",
+    "image_url": "https://pesdb.net/assets/img/card/f106801878116465.png",
+    "source_url": "https://pesdb.net/efootball/packs/internazionale-milano-26-27-2026-10-08"
+  },
+  {
+    "id": "7ee4cc4db6ef",
+    "category": "Thiago Alcantara",
+    "title": "1 Players",
+    "player_count": 1,
+    "release_date": "2026-08-24",
+    "image_url": "https://pesdb.net/assets/img/card/f88045755867302.png",
+    "source_url": "https://pesdb.net/efootball/packs/thiago-alcantara-2026-08-24"
+  },
+  {
+    "id": "140081ba7705",
+    "category": "Leo Messi 2027",
+    "title": "11 Players",
+    "player_count": 11,
+    "release_date": "2026-08-13",
+    "image_url": "https://pesdb.net/assets/img/card/f88046829575511.png",
+    "source_url": "https://pesdb.net/efootball/packs/leo-messi-2027-2026-08-13"
+  },
+  {
+    "id": "7266fbbfc9e4",
+    "category": "Lamine Yamal 2027",
+    "title": "11 Players",
+    "player_count": 11,
+    "release_date": "2026-08-13",
+    "image_url": "https://pesdb.net/assets/img/card/f88047098165570.png",
+    "source_url": "https://pesdb.net/efootball/packs/lamine-yamal-2027-2026-08-13"
   }
 ]
