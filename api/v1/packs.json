@@ -1,5 +1,23 @@
 [
   {
+    "id": "ffe59b8fb83f",
+    "category": "Epic",
+    "title": "Piemonte BN",
+    "player_count": 11,
+    "release_date": "2026-12-28",
+    "image_url": "https://pesdb.net/assets/img/card/f88047635012320.png",
+    "source_url": "https://pesdb.net/efootball/packs/piemonte-bn-2026-12-28"
+  },
+  {
+    "id": "3d0d9b4ac5b4",
+    "category": "Club Selection",
+    "title": "Manchester B",
+    "player_count": 8,
+    "release_date": "2026-12-28",
+    "image_url": "https://pesdb.net/assets/img/card/f105878191737255.png",
+    "source_url": "https://pesdb.net/efootball/packs/manchester-b-2026-12-28"
+  },
+  {
     "id": "a323e2b91f79",
     "category": "Show Time",
     "title": "Defensive Stalwart",
@@ -34,24 +52,6 @@
     "release_date": "2026-12-24",
     "image_url": "https://pesdb.net/assets/img/card/f55073828898601.png",
     "source_url": "https://pesdb.net/efootball/packs/brasileirao-2026-12-24-50fc8123"
-  },
-  {
-    "id": "2d9032a964da",
-    "category": "Epic",
-    "title": "European Clubs Attackers",
-    "player_count": 11,
-    "release_date": "2026-12-21",
-    "image_url": "https://pesdb.net/assets/img/card/f88046292699674.png",
-    "source_url": "https://pesdb.net/efootball/packs/european-clubs-attackers-2026-12-21"
-  },
-  {
-    "id": "b1c4a5421c34",
-    "category": "Epic",
-    "title": "Japan",
-    "player_count": 11,
-    "release_date": "2026-12-21",
-    "image_url": "https://pesdb.net/assets/img/card/f88047634874531.png",
-    "source_url": "https://pesdb.net/efootball/packs/japan-2026-12-21"
   },
   {
     "id": "3eccc910a412",
