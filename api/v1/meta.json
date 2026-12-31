@@ -1,9 +1,9 @@
 {
   "game": "eFootball 2027",
   "game_version": "6.2.1",
-  "source_last_updated": "2026-12-28",
-  "synced_at_utc": "2026-12-31T04:53:16.292264+00:00",
+  "source_last_updated": "2026-12-31",
+  "synced_at_utc": "2026-12-31T19:28:12.551123+00:00",
   "total_players": 360,
   "total_packs": 28,
-  "db_sha256": "539e0c18d299e7e105b3939032d16035bcfad7b41e482375aeed8c79bdd62615"
+  "db_sha256": "c958588f01f538d5d143d082e9d736d8006d42682ced01e35884deb0e53fc7af"
 }

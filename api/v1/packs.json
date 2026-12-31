@@ -1,5 +1,50 @@
 [
   {
+    "id": "98059feb1d12",
+    "category": "Show Time",
+    "title": "Kick Artists",
+    "player_count": 11,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f106806173130318.png",
+    "source_url": "https://pesdb.net/efootball/packs/kick-artists-2026-12-31"
+  },
+  {
+    "id": "a0536340135a",
+    "category": "Show Time",
+    "title": "J.LEAGUE Monthly MVPs",
+    "player_count": 16,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f106795704114146.png",
+    "source_url": "https://pesdb.net/efootball/packs/j-league-monthly-mvps-2026-12-31"
+  },
+  {
+    "id": "0ed861c6bd2c",
+    "category": "POTW",
+    "title": "Encored Stars 31 Dec '26",
+    "player_count": 33,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f52902454422624.png",
+    "source_url": "https://pesdb.net/efootball/packs/encored-stars-31-dec-26-2026-12-31"
+  },
+  {
+    "id": "3913b7d90052",
+    "category": "Highlight",
+    "title": "Veteran Stars",
+    "player_count": 11,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f105875255595434.png",
+    "source_url": "https://pesdb.net/efootball/packs/veteran-stars-2026-12-31"
+  },
+  {
+    "id": "e33617c631f0",
+    "category": "Highlight",
+    "title": "Mid-season MVPs",
+    "player_count": 8,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f105881949810740.png",
+    "source_url": "https://pesdb.net/efootball/packs/mid-season-mvps-2026-12-31"
+  },
+  {
     "id": "ffe59b8fb83f",
     "category": "Epic",
     "title": "Piemonte BN",
@@ -16,42 +61,6 @@
     "release_date": "2026-12-28",
     "image_url": "https://pesdb.net/assets/img/card/f105878191737255.png",
     "source_url": "https://pesdb.net/efootball/packs/manchester-b-2026-12-28"
-  },
-  {
-    "id": "a323e2b91f79",
-    "category": "Show Time",
-    "title": "Defensive Stalwart",
-    "player_count": 11,
-    "release_date": "2026-12-24",
-    "image_url": "https://pesdb.net/assets/img/card/f106804294079370.png",
-    "source_url": "https://pesdb.net/efootball/packs/defensive-stalwart-2026-12-24"
-  },
-  {
-    "id": "aa38d2a41d0e",
-    "category": "Big Time & Show Time",
-    "title": "Brasileirão",
-    "player_count": 12,
-    "release_date": "2026-12-24",
-    "image_url": "https://pesdb.net/assets/img/card/f89138019808048.png",
-    "source_url": "https://pesdb.net/efootball/packs/brasileirao-2026-12-24"
-  },
-  {
-    "id": "aec8057bdf7a",
-    "category": "POTW",
-    "title": "Worldwide 24 Dec '26",
-    "player_count": 11,
-    "release_date": "2026-12-24",
-    "image_url": "https://pesdb.net/assets/img/card/f52906749462951.png",
-    "source_url": "https://pesdb.net/efootball/packs/worldwide-24-dec-26-2026-12-24"
-  },
-  {
-    "id": "59eed1462378",
-    "category": "POTS",
-    "title": "Brasileirão",
-    "player_count": 19,
-    "release_date": "2026-12-24",
-    "image_url": "https://pesdb.net/assets/img/card/f55073828898601.png",
-    "source_url": "https://pesdb.net/efootball/packs/brasileirao-2026-12-24-50fc8123"
   },
   {
     "id": "3eccc910a412",
@@ -117,24 +126,6 @@
     "source_url": "https://pesdb.net/efootball/packs/friend-invitation-2026-12-03"
   },
   {
-    "id": "434d436f953f",
-    "category": "Highlight",
-    "title": "The Academy Stars",
-    "player_count": 8,
-    "release_date": "2026-12-03",
-    "image_url": "https://pesdb.net/assets/img/card/f105881681429533.png",
-    "source_url": "https://pesdb.net/efootball/packs/the-academy-stars-2026-12-03"
-  },
-  {
-    "id": "d557a96b236d",
-    "category": "League Selection",
-    "title": "Spanish Nov '26",
-    "player_count": 11,
-    "release_date": "2026-11-05",
-    "image_url": "https://pesdb.net/assets/img/card/f105874702075941.png",
-    "source_url": "https://pesdb.net/efootball/packs/spanish-nov-26-2026-11-05"
-  },
-  {
     "id": "22802c956d6c",
     "category": "Show Time",
     "title": "Road to CAF AFCON 2027",
@@ -151,6 +142,24 @@
     "release_date": "2026-08-13",
     "image_url": "https://pesdb.net/assets/img/card/f106784966581591.png",
     "source_url": "https://pesdb.net/efootball/packs/welcome-to-efootball-2026-08-13"
+  },
+  {
+    "id": "f486d5eeba7f",
+    "category": "Mori Naoki 26-27 (Nov)",
+    "title": "2 Players",
+    "player_count": 2,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f105906914383408.png",
+    "source_url": "https://pesdb.net/efootball/packs/mori-naoki-26-27-nov-2026-12-31"
+  },
+  {
+    "id": "5e6563fcc5d7",
+    "category": "Funakoshi Yuzo 26-27 (Nov)",
+    "title": "2 Players",
+    "player_count": 2,
+    "release_date": "2026-12-31",
+    "image_url": "https://pesdb.net/assets/img/card/f105907182779041.png",
+    "source_url": "https://pesdb.net/efootball/packs/funakoshi-yuzo-26-27-nov-2026-12-31"
   },
   {
     "id": "dc13afb04a50",
@@ -214,15 +223,6 @@
     "release_date": "2026-10-15",
     "image_url": "https://pesdb.net/assets/img/card/f105864501511999.png",
     "source_url": "https://pesdb.net/efootball/packs/jurgen-klopp-2026-10-15"
-  },
-  {
-    "id": "5da9cb2b1817",
-    "category": "Internazionale Milano 26-27",
-    "title": "11 Players",
-    "player_count": 11,
-    "release_date": "2026-10-08",
-    "image_url": "https://pesdb.net/assets/img/card/f106801878116465.png",
-    "source_url": "https://pesdb.net/efootball/packs/internazionale-milano-26-27-2026-10-08"
   },
   {
     "id": "7ee4cc4db6ef",
